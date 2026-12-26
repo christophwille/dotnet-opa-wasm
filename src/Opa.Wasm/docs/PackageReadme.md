@@ -1,6 +1,6 @@
 ﻿## About
 
-Built and tested against Open Policy Agent v1.9.0
+Built and tested against Open Policy Agent v1.23.3
 
 
 ## Features
