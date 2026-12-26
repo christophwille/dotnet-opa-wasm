@@ -40,7 +40,8 @@
           "type": "boolean"
         },
         "type": "function"
-      }
+      },
+      "deprecated": true
     },
     {
       "name": "and",
@@ -95,7 +96,8 @@
           "type": "boolean"
         },
         "type": "function"
-      }
+      },
+      "deprecated": true
     },
     {
       "name": "array.concat",
@@ -107,6 +109,26 @@
             },
             "type": "array"
           },
+          {
+            "dynamic": {
+              "type": "any"
+            },
+            "type": "array"
+          }
+        ],
+        "result": {
+          "dynamic": {
+            "type": "any"
+          },
+          "type": "array"
+        },
+        "type": "function"
+      }
+    },
+    {
+      "name": "array.flatten",
+      "decl": {
+        "args": [
           {
             "dynamic": {
               "type": "any"
@@ -385,7 +407,8 @@
           "type": "array"
         },
         "type": "function"
-      }
+      },
+      "deprecated": true
     },
     {
       "name": "cast_boolean",
@@ -399,7 +422,8 @@
           "type": "boolean"
         },
         "type": "function"
-      }
+      },
+      "deprecated": true
     },
     {
       "name": "cast_null",
@@ -413,7 +437,8 @@
           "type": "null"
         },
         "type": "function"
-      }
+      },
+      "deprecated": true
     },
     {
       "name": "cast_object",
@@ -435,7 +460,8 @@
           "type": "object"
         },
         "type": "function"
-      }
+      },
+      "deprecated": true
     },
     {
       "name": "cast_set",
@@ -452,7 +478,8 @@
           "type": "set"
         },
         "type": "function"
-      }
+      },
+      "deprecated": true
     },
     {
       "name": "cast_string",
@@ -466,7 +493,8 @@
           "type": "string"
         },
         "type": "function"
-      }
+      },
+      "deprecated": true
     },
     {
       "name": "ceil",
@@ -1716,6 +1744,23 @@
       }
     },
     {
+      "name": "internal.template_string",
+      "decl": {
+        "args": [
+          {
+            "dynamic": {
+              "type": "any"
+            },
+            "type": "array"
+          }
+        ],
+        "result": {
+          "type": "string"
+        },
+        "type": "function"
+      }
+    },
+    {
       "name": "internal.test_case",
       "decl": {
         "args": [
@@ -2287,7 +2332,15 @@
           }
         ],
         "result": {
-          "type": "any"
+          "dynamic": {
+            "key": {
+              "type": "any"
+            },
+            "value": {
+              "type": "any"
+            }
+          },
+          "type": "object"
         },
         "type": "function"
       }
@@ -2449,7 +2502,8 @@
           "type": "array"
         },
         "type": "function"
-      }
+      },
+      "nondeterministic": true
     },
     {
       "name": "json.patch",
@@ -2489,6 +2543,20 @@
         ],
         "result": {
           "type": "any"
+        },
+        "type": "function"
+      }
+    },
+    {
+      "name": "json.pointer_escape",
+      "decl": {
+        "args": [
+          {
+            "type": "string"
+          }
+        ],
+        "result": {
+          "type": "string"
         },
         "type": "function"
       }
@@ -2549,7 +2617,15 @@
           }
         ],
         "result": {
-          "type": "any"
+          "dynamic": {
+            "key": {
+              "type": "any"
+            },
+            "value": {
+              "type": "any"
+            }
+          },
+          "type": "object"
         },
         "type": "function"
       }
@@ -2612,7 +2688,8 @@
           "type": "array"
         },
         "type": "function"
-      }
+      },
+      "nondeterministic": true
     },
     {
       "name": "lower",
@@ -3073,7 +3150,8 @@
           "type": "boolean"
         },
         "type": "function"
-      }
+      },
+      "deprecated": true
     },
     {
       "name": "net.lookup_ip_addr",
@@ -3181,7 +3259,15 @@
           }
         ],
         "result": {
-          "type": "any"
+          "dynamic": {
+            "key": {
+              "type": "any"
+            },
+            "value": {
+              "type": "any"
+            }
+          },
+          "type": "object"
         },
         "type": "function"
       }
@@ -3284,7 +3370,15 @@
           }
         ],
         "result": {
-          "type": "any"
+          "dynamic": {
+            "key": {
+              "type": "any"
+            },
+            "value": {
+              "type": "any"
+            }
+          },
+          "type": "object"
         },
         "type": "function"
       }
@@ -3351,7 +3445,7 @@
           }
         ],
         "result": {
-          "type": "any"
+          "type": "boolean"
         },
         "type": "function"
       }
@@ -3384,7 +3478,15 @@
           }
         ],
         "result": {
-          "type": "any"
+          "dynamic": {
+            "key": {
+              "type": "any"
+            },
+            "value": {
+              "type": "any"
+            }
+          },
+          "type": "object"
         },
         "type": "function"
       }
@@ -3409,7 +3511,15 @@
           }
         ],
         "result": {
-          "type": "any"
+          "dynamic": {
+            "key": {
+              "type": "any"
+            },
+            "value": {
+              "type": "any"
+            }
+          },
+          "type": "object"
         },
         "type": "function"
       }
@@ -3591,7 +3701,8 @@
           "type": "boolean"
         },
         "type": "function"
-      }
+      },
+      "deprecated": true
     },
     {
       "name": "regex.find_all_string_submatch_n",
@@ -3906,7 +4017,8 @@
           "type": "set"
         },
         "type": "function"
-      }
+      },
+      "deprecated": true
     },
     {
       "name": "sort",
@@ -4175,6 +4287,29 @@
         ],
         "result": {
           "type": "string"
+        },
+        "type": "function"
+      }
+    },
+    {
+      "name": "strings.split_n",
+      "decl": {
+        "args": [
+          {
+            "type": "string"
+          },
+          {
+            "type": "string"
+          },
+          {
+            "type": "number"
+          }
+        ],
+        "result": {
+          "dynamic": {
+            "type": "string"
+          },
+          "type": "array"
         },
         "type": "function"
       }
@@ -4751,6 +4886,42 @@
       }
     },
     {
+      "name": "uri.is_valid",
+      "decl": {
+        "args": [
+          {
+            "type": "string"
+          }
+        ],
+        "result": {
+          "type": "boolean"
+        },
+        "type": "function"
+      }
+    },
+    {
+      "name": "uri.parse",
+      "decl": {
+        "args": [
+          {
+            "type": "string"
+          }
+        ],
+        "result": {
+          "dynamic": {
+            "key": {
+              "type": "string"
+            },
+            "value": {
+              "type": "string"
+            }
+          },
+          "type": "object"
+        },
+        "type": "function"
+      }
+    },
+    {
       "name": "urlquery.decode",
       "decl": {
         "args": [
@@ -4960,6 +5131,9 @@
   ],
   "features": [
     "keywords_in_refs",
-    "rego_v1"
+    "rego_v1",
+    "rego_v2",
+    "rego_v2_import",
+    "template_strings"
   ]
 }
