@@ -1,0 +1,16 @@
+<Solution>
+  <Folder Name="/Policies/">
+    <File Path="../sample-policies/abort.rego" />
+    <File Path="../sample-policies/build.ps1" />
+    <File Path="../sample-policies/custom-builtincall.rego" />
+    <File Path="../sample-policies/example-one.rego" />
+    <File Path="../sample-policies/example.rego" />
+    <File Path="../sample-policies/rbac.rego" />
+    <File Path="../sample-policies/README.md" />
+    <File Path="../sample-policies/simple-custom-builtincall.rego" />
+  </Folder>
+  <Project Path="Opa.Wasm.Benchmarks/Opa.Wasm.Benchmarks.csproj" />
+  <Project Path="Opa.Wasm.ConsoleSample/Opa.Wasm.ConsoleSample.csproj" />
+  <Project Path="Opa.Wasm.UnitTests/Opa.Wasm.UnitTests.csproj" />
+  <Project Path="Opa.Wasm/Opa.Wasm.csproj" />
+</Solution>

@@ -18,11 +18,11 @@ jobs:
       with:
         dotnet-version: 10.0.x
     - name: Restore dependencies
-      run: dotnet restore src
+      run: dotnet restore src/DotNetOpaWasm.slnx
     - name: Build
-      run: dotnet build src --no-restore
+      run: dotnet build src/DotNetOpaWasm.slnx --no-restore
     - name: Test
-      run: dotnet test src --no-build --verbosity normal
+      run: dotnet test src/DotNetOpaWasm.slnx --no-build --verbosity normal
     - name: Create NuGet package
       run: dotnet pack src/Opa.Wasm/Opa.Wasm.csproj -c Release
     - name: Upload NuGet package artifact
